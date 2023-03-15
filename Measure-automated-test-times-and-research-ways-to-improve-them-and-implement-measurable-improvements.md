@@ -1,6 +1,6 @@
-## 10. Automated Test Time Optimization
+## Automated Test Time Optimization
 
-Measure automated test times and research ways to improve them and implement measurable improvements
+10. Measure automated test times and research ways to improve them and implement measurable improvements
 
 ### Epic 1: Analyze Automated Test Time
 
