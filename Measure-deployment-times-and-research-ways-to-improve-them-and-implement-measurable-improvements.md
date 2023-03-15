@@ -1,6 +1,6 @@
-## 9. Deployment Time Optimization
+## Deployment Time Optimization
 
-Measure deployment times and research ways to improve them and implement measurable improvements
+9. Measure deployment times and research ways to improve them and implement measurable improvements
 
 ### Epic 1: Analyze Deployment Time
 
