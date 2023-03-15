@@ -2,13 +2,18 @@
 
 Initiatives
 
-Initiative 1. Accessibility Audit: Conduct a comprehensive accessibility audit of the website to identify accessibility barriers and prioritize areas for improvement.
+Initiative 1. Accessibility Research: Conduct a comprehensive accessibility research to identify accessibility barriers and prioritize areas for improvement.
 
 Epic 1. Accessibility Evaluation and Planning: Conduct an initial evaluation of the website's accessibility and develop a plan for making necessary changes.
 
 - Story 1. Research Accessibility Best Practices: As a member of the accessibility task force, research accessibility best practices and recommend updates to the website's accessibility guidelines.
 
-- Story 2. Conduct Accessibility Audit: As a member of the accessibility task force, conduct an accessibility audit of the website using industry-standard tools and methods.
+- Implement the research
+
+- Test the implementation
+
+
+
 
 - Story 3. Implement Accessibility Changes: As a web developer, implement accessibility changes to the website, including updates to code, content, and design, based on the recommendations from the accessibility audit.
 
