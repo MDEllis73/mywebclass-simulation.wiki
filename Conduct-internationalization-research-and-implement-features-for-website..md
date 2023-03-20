@@ -1,3 +1,5 @@
+Initiative: 2. Conduct internationalization research and implement features for website.
+
 Epic: Internationalization Research
 
 User story: Conduct user research to identify the languages and regions the website should support. Identify the features required to support the identified languages and regions. 
