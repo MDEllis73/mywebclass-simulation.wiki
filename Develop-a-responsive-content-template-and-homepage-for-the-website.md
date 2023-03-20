@@ -18,7 +18,7 @@ Acceptance Criteria:
 
 Duration: 3 hours
 ***
-Task: Develop a content strategy that outlines the target audience, key messaging, and desired outcomes for the website content, as well as a plan for creating and publishing new content regularly.
+TASK: Develop a content strategy that outlines the target audience, key messaging, and desired outcomes for the website content, as well as a plan for creating and publishing new content regularly.
 
 1. Define the Target Audience
 -Target audience will be teachers in the United States, but market research can be done to understand target audience's demographics, interests, and pain points. You can use surveys, interviews, focus groups, and online analytics to collect this information.
