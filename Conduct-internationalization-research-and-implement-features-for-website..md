@@ -24,10 +24,10 @@ TASK: Conduct research to gather information on the languages and regions that t
  
 2. Conduct research to determine which languages and regions should be supported on the website based on the target audience's characteristics: 
 -Since it will be in English, ensure that the HTML tag of your website includes the "lang" attribute to specify the language of the content. For example, if your website is primarily in English, use "en" as the language code: html lang="en"
-- If other languages need to be added after more research:p lang="fr">Bonjour, comment allez-vous?
+- If other languages need to be added after more research:p lang="fr"....Bonjour, comment allez-vous?
  
 3. Identify the features required to support the identified languages and regions, such as translations, formatting, or cultural adaptations: 
--If it requires multiple languages at the same time: Use UTF-8 as the character encoding for web content by adding this part in the head section of the HTML document with the following code: // <meta charset="UTF-8">
+-If it requires multiple languages at the same time: Use UTF-8 as the character encoding for web content by adding this part in the head section of the HTML document with the following code: meta charset="UTF-8"
  
 4. Create a plan to implement the internationalization features, including timelines and resource requirements: 
 - Could be done by working with translators, designers, and developers to create and implement the necessary changes but not realistic in our position.
