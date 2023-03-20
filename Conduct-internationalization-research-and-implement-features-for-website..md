@@ -27,7 +27,7 @@ TASK: Conduct research to gather information on the languages and regions that t
 - If other languages need to be added after more research: "<p lang="fr">Bonjour, comment allez-vous?</p>"
  
 3. Identify the features required to support the identified languages and regions, such as translations, formatting, or cultural adaptations: 
--If it requires multiple languages at the same time: Use UTF-8 as the character encoding for web content by adding this part in the head section of the HTML document with the following code: <!--- <meta charset="UTF-8"> -->
+-If it requires multiple languages at the same time: Use UTF-8 as the character encoding for web content by adding this part in the head section of the HTML document with the following code: // <meta charset="UTF-8">
  
 4. Create a plan to implement the internationalization features, including timelines and resource requirements: 
 - Could be done by working with translators, designers, and developers to create and implement the necessary changes but not realistic in our position.
