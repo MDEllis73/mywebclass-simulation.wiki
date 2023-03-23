@@ -46,7 +46,6 @@ GOOGLE ANALYTICS PAGE
 
 ![image](https://user-images.githubusercontent.com/123077642/226811059-015066ef-a266-4c65-a677-a5202d0f45da.png)
 
-Written Part
 ![image](https://user-images.githubusercontent.com/123077642/227076406-7ea9a670-5120-457e-a003-697280c9567a.png)
 
 ***
