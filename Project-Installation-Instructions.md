@@ -1,38 +1,50 @@
-# Installation Instructions for MyWebClass Project
+## Installing Node.js and Git - Windows
 
-These instructions will guide you through the process of setting up a local development server for the website project. Follow these steps carefully to ensure a successful installation.
+1. Download the Node.js installer for Windows from the official [Node.js website](https://nodejs.org/en/download/).
+2. Run the downloaded installer and follow the installation wizard prompts. Make sure to accept the default settings unless you have a specific reason to change them.
+3. Download the Git installer for Windows from the official [Git website](https://git-scm.com/download/win.).
+4. Run the downloaded installer and follow the installation wizard prompts. Again, make sure to accept the default settings unless you have a specific reason to change them.
+5. Once the installation is complete, open the Command Prompt or PowerShell and enter the following commands to verify that both Node.js and Git are installed correctly:
 
-1. Install Node.js
-   - Download the latest version of Node.js from the official website [nodejs.org](https://nodejs.org).
-   - Run the installer and follow the on-screen instructions to complete the installation.
+`node-v`
+`git --version`
 
-2. Install Git
-   - Download the latest version of Git from the official website [git-scm.com](https://git-scm.com).
-   - Run the installer and follow the on-screen instructions to complete the installation.
+If you see the version numbers for both Node.js and Git, you have successfully installed them on your Windows machine.
 
-3. Clone the project repository
-   - Open a command prompt or terminal window.
-   - Change to the directory where you want to store the project files.
-   - Run the following command to clone the project repository:
-     ```
-     git clone https://github.com/MDEllis73/mywebclass-simulation.git
-     ```
+## Installing Node.js and Git - macOS
 
-4. Install project dependencies
-   - Change to the project directory by running the following command:
-     ```
-     cd mywebclass-simulation
-     ```
-   - Run the following command to install project dependencies:
-     ```
-     npm install
-     ```
+1. Open the Terminal app on your Mac.
+2. Install Homebrew by entering the following command in the Terminal:
 
-5. Start the development server
-   - Run the following command to start the development server:
-     ```
-     npm start
-     ```
-   - Open a web browser and navigate to [http://localhost:3000](http://localhost:3000) to view the website.
+`/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"`
 
-Congratulations! You have successfully set up a development server for the website project. You can now start making changes to the project files and view the changes in real time by refreshing the web browser.
+3. Once Homebrew is installed, enter the following command in the Terminal to install Node.js:
+`brew install node`
+
+4. Next, install Git by entering the following command in the Terminal:
+
+`brew install git`
+
+5. Once the installation is complete, enter the following commands in the Terminal to verify that both Node.js and Git are installed correctly:
+
+`node -v`
+`git --version`
+
+If you see the version numbers for both Node.js and Git, you have successfully installed them on your macOS machine.
+
+## Installing PyCharm on Windows and macOS
+
+1. Download the PyCharm installer for your operating system from the official JetBrains website: https://www.jetbrains.com/pycharm/download/.
+2. Run the downloaded installer and follow the installation wizard prompts. Make sure to accept the default settings unless you have a specific reason to change them.
+3. Once the installation is complete, open PyCharm and create a new project.
+
+## Cloning a GitHub Repository into PyCharm
+
+1. Open PyCharm and click on "Check out from Version Control" on the welcome screen or select "VCS" > "Get from Version Control" from the menu bar.
+2. In the "Get from Version Control" dialog box, select "Git" as the version control system.
+3. Enter the URL of the GitHub repository you want to clone into PyCharm.
+4. Choose a directory on your local machine where you want to save the repository.
+5. Click "Clone" to begin the cloning process.
+6. Once the cloning is complete, PyCharm will open the project and you can start working on it.
+
+That's it! You should now be able to install Node.js and Git on your Windows or macOS machine, install PyCharm, and clone a GitHub repository into PyCharm. Let me know if you have any questions or run into any issues.
