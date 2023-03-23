@@ -25,6 +25,7 @@ Acceptance Criteria:
 * Third, review the GDPR requirements for data protection, including data minimization, transparency, and user rights.
 * Last, decide whether to use the Google Consent API and Javascript to manage user consents and process personal data.
 
+GOOGLE ANALYTICS PAGE
 ![image](https://user-images.githubusercontent.com/123077642/227077000-e553404d-7251-4e0b-b5da-9f10dcd550e5.png)
 
 ***
