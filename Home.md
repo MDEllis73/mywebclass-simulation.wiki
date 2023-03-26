@@ -1,6 +1,6 @@
 Welcome to the MDEllis73/mywebclass-simulation wiki!
 
-There is a link to the deveopment site here: [Website](https://mdellis73.github.io/mywebclass-simulation/)
+There is a link to the development site here: [Website](https://mdellis73.github.io/mywebclass-simulation/)
 
 For instructions on how to work on the project, click here: [Installation Instructions](https://github.com/MDEllis73/mywebclass-simulation/wiki/Project-Installation-Instructions)
 
